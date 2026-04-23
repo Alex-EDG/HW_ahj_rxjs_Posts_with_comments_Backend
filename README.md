@@ -14,7 +14,7 @@
 
 ## Posts with comments* (задача со звёздочкой)
 
-Backend [Posts with comments](https://hw-ahj-rxjs-posts-with-comments-backend.vercel.app)
+[Posts with comments](https://hw-ahj-rxjs-posts-with-comments-bac.vercel.app)
 
 Важно: эта задача не является обязательной. Её (не)выполнение не влияет на получение зачёта по ДЗ.
 
